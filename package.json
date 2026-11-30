@@ -1,0 +1,21 @@
+{
+  "name": "siddharth-portfolio-nextjs",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Full-stack Next.js App Router portfolio for Siddharth Chaudhary with architectural monochrome design, Gemini 3.8 Flash BB-8 Hologram Agent, and Nodemailer contact API",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test:api": "node tests/services.test.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.460.0",
+        "next": "^16.4.6",
+    "nodemailer": "^10.6.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "type": "module"
+}
