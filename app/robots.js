@@ -1,4 +1,4 @@
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://sidportfolieo.netlify.app";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://sid-chaudhary-portfolio.vercel.app";
 
 export default function robots() {
   return {
